@@ -1,0 +1,12 @@
+# Environments
+.env.example
+__pycache__/
+
+# Databases
+*.db
+solar_flare.db
+
+# Frontend (if applicable)
+node_modules/
+dist/
+.DS_Store
